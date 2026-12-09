@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LogStream — Multi-GB Log &amp; JSONL Explorer, Live Tail &amp; Structural Log Diff for JetBrains IDEs</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #171a21;
+      --border: #262b36;
+      --fg: #e8ecf2;
+      --muted: #98a2b3;
+      --accent: #d97706;
+      --accent-soft: rgba(217, 119, 6, 0.16);
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --border: #e2e8f0;
+        --fg: #0f172a;
+        --muted: #475569;
+        --accent: #b45309;
+        --accent-soft: rgba(180, 83, 9, 0.10);
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.6;
+      padding: 48px 20px;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 13px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    h1 { font-size: 38px; line-height: 1.15; margin-bottom: 14px; letter-spacing: -0.02em; }
+    .lead { font-size: 18px; color: var(--muted); margin-bottom: 28px; max-width: 740px; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 36px; }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      border: 1px solid var(--border);
+      color: var(--fg);
+      background: var(--card);
+    }
+    .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .hero-img {
+      width: 100%;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      margin-bottom: 32px;
+      display: block;
+    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin-bottom: 36px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px;
+    }
+    .card h3 { font-size: 15px; margin-bottom: 8px; }
+    .card p { font-size: 14px; color: var(--muted); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    footer a { color: var(--fg); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">JetBrains IDEs · 100% Local · Pure JVM · Zero Telemetry</span>
+    <h1>LogStream</h1>
+    <p class="lead">Open multi-GB <code>.log</code>, <code>.jsonl</code>, and <code>.ndjson</code> files in milliseconds with rotation-safe Live Tail, ANSI colors, multiline stacktraces, Error Pattern Grouping, Timeline Histogram, and PR-safe Structural Log Diff.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/PrinzFeuer/logstream">GitHub Repository &amp; Issues</a>
+      <a class="btn" href="https://github.com/PrinzFeuer/logstream/blob/main/PRIVACY.md">Privacy Policy</a>
+      <a class="btn" href="https://github.com/PrinzFeuer/logstream/blob/main/EULA.md">EULA</a>
+    </div>
+    <img class="hero-img" src="./screenshots/01_logstream_structural_diff_dark.png" alt="LogStream Structural Log Diff">
+    <div class="grid">
+      <div class="card">
+        <h3>Multi-GB Sparse Indexing</h3>
+        <p>Instant paging across massive logs and 100k+ line JSONL streams via <code>FileChannel</code> checkpoints, UTF-16LE BOM support, and bounded per-line memory.</p>
+      </div>
+      <div class="card">
+        <h3>Error Grouping &amp; Timeline</h3>
+        <p>Deduplicates noisy errors into normalized templates, highlights spikes in a clickable Timeline Histogram, and filters structured fields like <code>service=payments latency_ms&gt;800</code>.</p>
+      </div>
+      <div class="card">
+        <h3>PR-Safe Structural Log Diff</h3>
+        <p>Compare two releases to spot <code>+ NEW</code> errors, <code>&uarr; SPIKE</code> regressions, and <code>&check; RESOLVED</code> warnings — with automatic Bearer/JWT/AWS/email redaction ON by default.</p>
+      </div>
+    </div>
+    <footer>
+      <span>LogStream for JetBrains IDEs</span>
+      <a href="https://github.com/PrinzFeuer/logstream/issues">Issue Tracker</a>
+      <a href="https://github.com/PrinzFeuer/logstream/blob/main/PRIVACY.md">Privacy Policy</a>
+      <a href="https://github.com/PrinzFeuer/logstream/blob/main/EULA.md">EULA</a>
+      <a href="https://github.com/PrinzFeuer/logstream/blob/main/CHANGELOG.md">Changelog</a>
+    </footer>
+  </div>
+</body>
+</html>
