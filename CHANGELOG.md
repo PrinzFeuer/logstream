@@ -1,6 +1,7 @@
-# Changelog — LogStream for JetBrains IDEs
+# Changelog — LogStream: Log & JSONL Viewer
 
 ## 1.0.1 (2026-12-10)
+- Updated Marketplace title to **LogStream: Log & JSONL Viewer**.
 - Zero-warning compatibility across IntelliJ Platform 2024.3 – 2026.1+ (migrated `FileEditorManager.openFile` / `openTextEditor` to `OpenFileDescriptor.navigate(true)`).
 - Improved Light-Mode ANSI contrast handling for bright terminal colors.
 
