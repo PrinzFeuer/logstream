@@ -1,5 +1,9 @@
 # Changelog — LogStream for JetBrains IDEs
 
+## 1.0.1 (2026-12-10)
+- Zero-warning compatibility across IntelliJ Platform 2024.3 – 2026.1+ (migrated `FileEditorManager.openFile` / `openTextEditor` to `OpenFileDescriptor.navigate(true)`).
+- Improved Light-Mode ANSI contrast handling for bright terminal colors.
+
 ## 1.0.0 (2026-12-09)
 - Initial release for IntelliJ Platform 2024.3 – 2026.1+ (Pure JVM, zero native dependencies, dynamically unloadable).
 - Multi-GB sparse-indexed `.log`, `.jsonl`, and `.ndjson` viewer with O(1) seek, UTF-16LE BOM support, and bounded per-line memory.
