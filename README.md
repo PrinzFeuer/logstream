@@ -1,4 +1,10 @@
-# LogStream for JetBrains IDEs
+# LogStream: Log & JSONL Viewer
+
+[![JetBrains Marketplace](https://img.shields.io/jetbrains/plugin/v/37219?label=JetBrains%20Marketplace&color=d97706)](https://plugins.jetbrains.com/plugin/37219)
+[![Downloads](https://img.shields.io/jetbrains/plugin/d/37219?label=Downloads)](https://plugins.jetbrains.com/plugin/37219)
+[![Rating](https://img.shields.io/jetbrains/plugin/r/rating/37219?label=Rating)](https://plugins.jetbrains.com/plugin/37219)
+
+**[Install from JetBrains Marketplace →](https://plugins.jetbrains.com/plugin/37219)**
 
 **Open multi-GB `.log`, `.jsonl`, and `.ndjson` files in milliseconds — with Windows rotation-safe Live Tail, ANSI colors, multiline stacktraces, Level Timeline Histogram, Error Pattern Grouping, and PR-Safe Structural Log Diff — directly inside IntelliJ IDEA, PyCharm, WebStorm, Rider, GoLand, DataGrip, and PhpStorm.**
 
@@ -61,9 +67,17 @@ All shortcuts are strictly component-scoped (zero global IDE keymap conflicts):
 
 ## Support & Links
 
+- **JetBrains Marketplace:** [LogStream: Log & JSONL Viewer](https://plugins.jetbrains.com/plugin/37219)
 - **Website:** [https://prinzfeuer.github.io/logstream/](https://prinzfeuer.github.io/logstream/)
 - **Report a Bug:** [Open a Bug Report](https://github.com/PrinzFeuer/logstream/issues/new?template=bug_report.md)
 - **Feature Request:** [Request a Feature](https://github.com/PrinzFeuer/logstream/issues/new?template=feature_request.md)
 - **Privacy Policy:** [PRIVACY.md](./PRIVACY.md)
 - **License Agreement (EULA):** [EULA.md](./EULA.md)
 - **Changelog:** [CHANGELOG.md](./CHANGELOG.md)
+
+---
+
+### More JetBrains Plugins by PrinzFeuer
+- **[SheetDiff: XLSX Editor & Diff](https://plugins.jetbrains.com/plugin/37205)** — Lossless `.xlsx`/`.xlsm`/`.xls` editor & structural Git diff
+- **[ParquetDiff: Avro Viewer & SQL](https://plugins.jetbrains.com/plugin/37217)** — Unlimited `.parquet`/`.avro` viewer, DuckDB SQL console & Schema/Row Git diff
+- **[SQLiteDiff: DB Viewer & Editor](https://plugins.jetbrains.com/plugin/37218)** — Zero-config SQLite 3 browser, WAL-safe transactional editor & Schema/Row Git diff
